@@ -10,6 +10,12 @@ What You'll Get:
 · Development Tools: Essential utilities for Python, Node.js, and Lua development
 
 ---
+## 🚀 Quick Start
+
+### Watch the tutorial first:
+[![YouTube Thumbnail](https://img.youtube.com/vi/UMmvBoS6-U8/0.jpg)](https://youtu.be/UMmvBoS6-U8?si=CDQRz2PuLqSioBIP)
+
+### Then follow these steps:
 
 Step 1: Installation Commands
 
